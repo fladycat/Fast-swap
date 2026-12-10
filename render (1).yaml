@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: fast-swap
+    runtime: docker
+    plan: free
+    dockerfilePath: ./dockerfile.txt
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: BASE_URL
+        value: https://fast-swap.onrender.com
