@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: fast-swap
+    runtime: docker
+    plan: free
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: TG_BOT_TOKEN
+        sync: false
+      - key: TG_WEBHOOK_SECRET
+        sync: false
